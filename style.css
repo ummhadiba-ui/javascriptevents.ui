@@ -1,0 +1,22 @@
+body{
+    background-color:azure;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.card{
+    display:flex;
+    text-align:center;
+    justify-content:center;
+    background-color:white;
+    border-radius:10px;
+    padding:15px;
+    width:400px;
+    height:150px;
+    border:2px solid pink;
+    box-shadow:0 3px 9px brown;
+}
+#btn{
+    border-radius:8px;
+    padding:15px;
+    border:none;
+    cursor:pointer;
+}

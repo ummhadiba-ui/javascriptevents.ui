@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FocusFlow</h1>
+        <h4>Plan • Focus • Achieve</h4>
+    </header>
+    <main>
+    <section class="card">
+            <h2>Ready to Focus?</h2>
+            <p>Set your study session and start focusing on one task at a time.</p>
+            </section>
+        <form>
+            <input type="text" id="topic" placeholder="Javascript DOM">
+            <label for="Subject">Subject:</label>
+            <select id="subject">
+                <option id="Javascript">Javascript</option>
+                <option id="HTML">HTML</option>
+                <option id="CSS">CSS</option>
+                <option id="MatheMatics">MatheMatics</option>
+                <option id="Physics">Physics</option>
+            </select>
+            <select id="duration">
+                <label for="duration">Duration:</label>
+                <option value="25">25 minutes</option>
+                <option value="45">45 minutes</option>
+                <option value="60">60 minutes</option>
+            </select>
+            <button id="btn">Start Session</button>
+        </form>
+        <p id="result">Your study session will appear here.</p>
+    </main>
+    <script src="event.js"></script>
+</body>
+</html>
